@@ -1,0 +1,21 @@
+Use case: stylized-concept
+Asset type: 360-degree equirectangular panorama texture for a browser/WebXR room viewer
+Primary request: create a seamless 360-degree indoor space that feels like standing inside a quiet Korean reading lounge
+Scene/background: warm wooden floor, curved bookshelves, low table, indoor plants, soft ceiling lamp, one large window, subtle rain marks on glass
+Style/medium: polished photorealistic environment art, restrained editorial interior design
+Composition/framing: equirectangular 2:1 panorama, camera at standing eye height in the exact center of the room, continuous left and right edges, visible ceiling and floor, no fisheye frame, no borders
+Lighting/mood: calm dawn light mixed with warm practical lighting, atmospheric but clear enough for inspection
+Color palette: warm wood, soft amber, muted teal, deep plant green, off-white paper tones
+Materials/textures: natural wood grain, woven mat texture, ceramic cups, linen cushions, slightly reflective glass
+Quality: high
+Constraints: no people, no text, no logos, no watermark, no cropped frame, no black bars, seamless horizontal wrap, usable as a 360 VR skybox texture
+Avoid: stock-photo staging, oversized furniture near the camera, distorted books, extreme blur, neon sci-fi palette, clutter
+
+Suggested generation target after OPENAI_API_KEY is set:
+model: gpt-image-2
+size: 3840x1920
+quality: high
+output_format: jpeg
+output path: D:\Codex_workspace\wallpaper\output\imagegen\360-room.jpg
+
+Note: the bundled local image_gen.py CLI currently rejects custom gpt-image-2 sizes in dry-run validation, so use this prompt directly in ChatGPT Images 2.0 or an updated OpenAI SDK call that accepts gpt-image-2 custom sizes.
